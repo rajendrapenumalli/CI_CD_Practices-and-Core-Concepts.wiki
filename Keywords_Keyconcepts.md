@@ -8,6 +8,10 @@
 * SCM
 * VCS
 * build
+  * branch
+  * trunk/master
+  * hotfix
+  * feature   
 * Unit test
 * API Contract Verification
 * Integration test
