@@ -23,5 +23,6 @@
 * pipeline
 * Docker
 * Infrastructure as code
-* Orchastration
+* Orchestration
 * Publicly available best practices.
+* SaS Model
