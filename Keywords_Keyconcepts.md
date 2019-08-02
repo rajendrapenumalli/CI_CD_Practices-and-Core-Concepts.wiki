@@ -1,11 +1,20 @@
 ### Keywords
+* Continuous Integration
+* Continuous Testing
+* Continuous Deployment
+* Release Cycle
 * artifact
 * artifactory
 * SCM
 * VCS
 * build
-* unittest
+* Unit test
+* API Contract Verification
+* Integration test
+* System Test
+* Isolated Component Test
 * static code analysis
 * workflow
 * pipeline
-* 
+* Docker
+
