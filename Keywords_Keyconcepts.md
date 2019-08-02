@@ -1,6 +1,7 @@
 ### Keywords
 * Continuous Integration
 * Continuous Testing
+* Continuous Delivary
 * Continuous Deployment
 * Release Cycle
 * artifact
